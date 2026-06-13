@@ -1,0 +1,19 @@
+# Data directories and files
+data/
+*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+venv/
+env/
+
+# Spark
+checkpoint/
+.checkpoint/
+spark-warehouse/
+
+# OS generated files
+.DS_Store
